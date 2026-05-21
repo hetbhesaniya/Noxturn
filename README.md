@@ -206,10 +206,10 @@ The user's onboarding profile (role, chronotype, anchor sleep window, sleep cond
 
 ## Team
 
-| Name | Role |
-|---|---|
-| **Vedant Ukani** | Backend · Risk Engine · Claude AI Layer |
-| **Het Bhesaniya** | Frontend · UI · Demo Flow |
-| **Abhinav** | Data · RAG · Supabase · Pitch |
+| Name |
+|---|
+| **Vedant Ukani** |
+| **Het Bhesaniya** |
+| **Abhinav** |
 
 ---
